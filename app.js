@@ -44,7 +44,7 @@ function render() {
         const detail = byScore
           ? (typeof result.score === 'number' ? ` · ${result.score} puntos` : '')
           : ` · ${result.wins}`;
-        return `<span><b>${index + 1}.</b> ${result.player}${detail}</span>`;
+        return `<span><b>${byScore ? result.position : index + 1}.</b> ${result.player}${detail}</span>`;
       }).join('');
     return `<article class="event"><div class="event-date"><strong>${day}</strong>${month} ${event.date.slice(0,4)}</div><div><div class="event-top"><span class="game">${event.game}</span><span class="game-tag">${event.mode}</span></div><div class="podium">${podium}</div></div></article>`;
   }).join('');

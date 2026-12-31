@@ -108,6 +108,35 @@
           "wins": 1
         }
       ]
+    },
+    {
+      "date": "2026-12-31",
+      "game": "Putt Party Paradise",
+      "mode": "Partida",
+      "results": [
+        {
+          "player": "Navarro",
+          "wins": 1
+        },
+        {
+          "player": "Guirado",
+          "wins": 1
+        }
+      ],
+      "scoreboard": [
+        {
+          "player": "Navarro",
+          "position": 1
+        },
+        {
+          "player": "Guirado",
+          "position": 1
+        },
+        {
+          "player": "Toni Garri",
+          "position": 3
+        }
+      ]
     }
   ]
 }
